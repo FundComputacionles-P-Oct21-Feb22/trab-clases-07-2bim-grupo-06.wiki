@@ -69,3 +69,38 @@ Permite construir el proyecto en etapas incrementales en donde cada etapa agrega
 
 ### Diseño Rápido de Aplicaciones (RAD)
 La metodología de desarrollo conocida como diseño rápido de aplicaciones RAD (rapid application development) ha tomado gran auge debido a la necesidad que tienen las instituciones de crear aplicaciones funcionales en un plazo de tiempo corto. RAD es un ciclo de desarrollo diseñado para crear aplicaciones de computadoras de alta calidad. 
+
+**Fases del RAD** 
+1. Modelado de gestión
+1. Modelado de datos
+1. Modelado de proceso
+1. Generación de aplicaciones
+1. Pruebas de entrega
+
+![](https://estilos-de.com/wp-content/uploads/2016/10/estilos-desarrollo_5.jpg)
+
+**Ventajas:**
+
+* Comprar puede ahorrar dinero en comparación con construir.
+* Los entregables pueden ser fácilmente trasladados a otra plataforma.
+* El desarrollo se realiza a un nivel de abstracción mayor.
+* Visibilidad temprana.
+* Mayor flexibilidad.
+* Menor codificación manual.
+* Mayor involucramiento de los usuarios.
+* Posiblemente menos fallas.
+* Posiblemente menor costo.
+* Ciclos de desarrollo más pequeños.
+* Interfaz gráfica estándar.
+
+**Desventajas:**
+* Comprar puede ser más caro que construir.
+* Costo de herramientas integradas y equipo necesario.
+* Progreso más difícil de medir.
+* Menos eficiente.
+* Menor precisión científica.
+* Riesgo de revertirse a las prácticas sin control de antaño. 
+
+
+
+
