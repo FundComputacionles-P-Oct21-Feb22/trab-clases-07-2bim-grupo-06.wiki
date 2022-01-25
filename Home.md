@@ -98,6 +98,39 @@ La metodología de desarrollo conocida como diseño rápido de aplicaciones RAD 
 * Menor precisión científica.
 * Riesgo de revertirse a las prácticas sin control de antaño. 
 
+### Metodologías Agiles 
+El Manifiesto Ágil describe, a grandes rasgos, cuáles son los principios en los que se basan los métodos reconocidos como ágiles. Este manifiesto propone un enfoque orientado hacia la participación del usuario y del cliente, más que hacia los procesos las herramientas, trabajando más en el software y menos en la documentación, colaborando más con los clientes en el en cambio, negocie y responda a los cambios sacrificando mano de obra si es necesario, el “Manifiesto Ágil” define los cuatro valores principales por los cuales deben guiarse las metodologías ágiles.
+
+![](https://www.luisan.net/blog/wp-content/uploads/2019/08/metodologias-agiles-1200.jpg)
+
+**Ventajas:**
+*Simplificación de la sobrecarga de procesos
+*Calidad mejorada
+*Mejorar la previsibilidad a través de una mejor gestión del riesgo
+*Mejor perfil de productividad 
+*Capacidad para aprovechar las inversiones realizadas
+*Realimentación continua con el cliente 
+*Equipo motivado
+
+**Tipos de metodologías:** 
+
+*PROGRAMACION EXTREMA: La programación extrema puede marcar un gran avance en la ingeniería de software. Esta nueva forma de trabajar fue creada por Beck, Ward Cunninghamn y Ron Jeffries a finales de los 90, La programación extrema ha pasado de ser una idea para un único proyecto a inundar todas las fábricas de software.  
+
+*SCRUM: El concepto de Scrum se originó en los procesos de desarrollo utilizados en productos exitosos en Japón y Estados Unidos. La metodología de trabajo Scrum tuvo sus principios básicos en la década de 1980, que fue desarrollado debido a su necesidad de reingeniería de procesos por Goldratt, Takeuchi Nonaka.
+
+*CRYSTAL: Crystal Clear es la encarnación más simplificada del y la que tiene la mayor cantidad de documentación disponible. Se define con un gran énfasis en el y muy ligeramente en comparación con los entregables, crystal ejecuta iteraciones cortas con comentarios frecuentes de usuarios/clientes, lo que minimiza la necesidad de productos intermedios.
+
+*Kanban: Esta metodología se originó a partir de la aplicación de procesos JIT diseñados por la empresa automotriz Toyota, en los cuales se utilizaron mapas visuales para identificar las necesidades en la cadena productiva. Kanban se basa en la idea de que el trabajo en él debe ser limitado y que nosotros solo debemos comenzar algo nuevo una vez que se haya entregado o movido un bloque de trabajo a otra función más adelante en la cadena .
+
+*FEATURE DRIVEN DEVELOPMENT (FDD):La metodología ágil FDD, con sus siglas en inglés Driven Development, fue impulsada por Jeff de Luca y Meter Coad en los años 80,Al igual que otras metodologías adaptativas, se centra en iteraciones cortas que ofrecen una funcionalidad tangible. Este enfoque no se enfoca en obtener el sino más bien en cómo se logran las fases y compilación. Sin embargo, fue diseñado para funcionar con otro software de desarrollo y no requiere el uso de ningún proceso específico.
+
+*ADAPTIVE SOFTWARE DEVELOPMENT (ASD): Esta metodología se basa en la idea de que las necesidades del cliente cambian constantemente durante el desarrollo y la entrega del proyecto. Esta técnica fue desarrollada por Jim Highsmith y Bayer a principios de la década de 1990. La novedad de esta metodología es que no es realmente una metodología de desarrollo de software, sino un método/técnica de inculcar una cultura adaptativa en el negocio
+
+*LEAN DEVELOPMENT (LD) Y LEAN SOFTWARE DEVELOPMENT (LSD): El desarrollo Lean es una adaptación a entornos de software de el método de producción que tiene Toyota para pequeños equipos de programadores. Se basa principalmente en construir un equipo fuerte, altamente preparado, capaz de realizar cualquier tarea en poco tiempo, dejando todo a la eficiencia y la calidad de los componentes del equipo e ignorando los procesos burocráticos que normalmente implican tener un sistema de producción predefinido.
+
+*PROCESO UNIFICADO DE DESARROLLO SOFTWARE: El proceso de desarrollo unificado es una metodología de software basada en componentes e interfaces bien . Junto con el lenguaje de modelado unificado , es el estándar más utilizado para el análisis , la implementación y la documentación de objetos. sistemas orientados. Es un proceso que puede ser especializado para una variedad de sistemas de software, en diferentes áreas de aplicación, diferentes organizaciones, diferentes niveles de habilidad y diferentes tamaños.
+
+
 
 
 
