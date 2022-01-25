@@ -104,13 +104,13 @@ El Manifiesto Ágil describe, a grandes rasgos, cuáles son los principios en lo
 ![](https://www.luisan.net/blog/wp-content/uploads/2019/08/metodologias-agiles-1200.jpg)
 
 **Ventajas:**
-*Simplificación de la sobrecarga de procesos
-*Calidad mejorada
-*Mejorar la previsibilidad a través de una mejor gestión del riesgo
-*Mejor perfil de productividad 
-*Capacidad para aprovechar las inversiones realizadas
-*Realimentación continua con el cliente 
-*Equipo motivado
+1.Simplificación de la sobrecarga de procesos
+2.Calidad mejorada
+3.Mejorar la previsibilidad a través de una mejor gestión del riesgo
+4.Mejor perfil de productividad 
+5.Capacidad para aprovechar las inversiones realizadas
+6.Realimentación continua con el cliente 
+7.Equipo motivado
 
 **Tipos de metodologías:** 
 
