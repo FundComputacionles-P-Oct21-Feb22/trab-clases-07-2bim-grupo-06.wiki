@@ -86,11 +86,8 @@ La metodología de desarrollo conocida como diseño rápido de aplicaciones RAD 
 * El desarrollo se realiza a un nivel de abstracción mayor.
 * Visibilidad temprana.
 * Mayor flexibilidad.
-* Menor codificación manual.
 * Mayor involucramiento de los usuarios.
-* Posiblemente menos fallas.
-* Posiblemente menor costo.
-* Ciclos de desarrollo más pequeños.
+* Posiblemente menos fallas y costo.
 * Interfaz gráfica estándar.
 
 **Desventajas:**
